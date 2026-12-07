@@ -1,0 +1,6 @@
+{
+  "name": "SupervisedLab 監督式學習互動實驗室",
+  "description": "專為監督式學習打造的數據視覺化、超參數即時調校與 AI 模型邏輯解析學習平台。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
